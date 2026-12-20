@@ -1,0 +1,3 @@
+Tournament,Round,Team1,Cap1_ID,Team1_IGNs,Team2,Cap2_ID,Team2_IGNs,Ref_ID,Scorer_ID,Match_Time,Report_Time,Toss_Time,Lobby_Time,DQ_Time,Extra_Tags,Extra_Msg
+XYZ,ROUND 1 • MATCH 1,Team A,1111111111111111,"Player1, Player2, Player3, Player4, Player5",Team C,33333333333333,"Enemy1, Enemy2, Enemy3, Enemy4, Enemy5",444444444444444,,7:00 PM IST,6:40 PM,6:50 PM,6:55 PM,7:10 PM,,Checking the message
+XYZ,ROUND 1 • MATCH 2,Team B,22222222222222,"Player6, Player7, Player8, Player9, Player10, Player11, Player12",BYE,BYE,BYE,,555555555555555,7:00 PM IST,6:40 PM,6:50 PM,6:55 PM,7:10 PM,6666666666666,

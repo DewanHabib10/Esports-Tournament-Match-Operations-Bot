@@ -1,0 +1,13 @@
+# Environment & Secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Real tournament CSVs (keep sample_matches.csv tracked)
+*.csv
+!sample_matches.csv
