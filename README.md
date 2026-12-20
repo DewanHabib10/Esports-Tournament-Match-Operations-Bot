@@ -31,6 +31,6 @@ An automated **Discord LeagueOps & Tournament Management Bot** built with `disco
 
 ### 2. Clone & Install
 ```bash
-git clone [https://github.com/YOUR_USERNAME/tournament-match-bot.git](https://github.com/YOUR_USERNAME/tournament-match-bot.git)
-cd tournament-match-bot
+git clone [https://github.com/DewanHabib10/Esports-Tournament-Match-Operations-Bot.git](https://github.com/DewanHabib10/Esports-Tournament-Match-Operations-Bot.git)
+cd Esports-Tournament-Match-Operations-Bot
 pip install -r requirements.txt
